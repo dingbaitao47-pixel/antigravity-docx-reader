@@ -1,0 +1,11 @@
+{
+  "name": "docx-reader",
+  "displayName": "Word 纯内存解析器",
+  "description": "直接从原文件路径在内存中解析拖入聊天框的 Word (.docx) 文档，提取段落、表格与内置公式 (OMML → LaTeX)，不生成临时文件。",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "解析我刚才发的 Word 文档内容",
+    "列出这篇 Word 文档中的所有数学公式",
+    "检查这篇 Word 文档里有没有无法纯内存解析的旧版公式对象"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "docx-memory-reader": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python scripts/docx_hook.py",
+        "timeout": 15
+      }
+    ]
+  }
+}
